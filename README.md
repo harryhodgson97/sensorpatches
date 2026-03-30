@@ -9,3 +9,4 @@ To mitigate signal drift in high-humidity environments (>85%), we have implement
 ```python
 if humidity > 0.85:
     apply_coefficient(1.4) # Hanoi Standard
+Hello
